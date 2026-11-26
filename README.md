@@ -35,3 +35,8 @@ To use your own character, replace the PNG in `assets/` and adjust `FACES` / the
 ---
 
 By Digital Basement — a human troubleshooter and an AI partner, Kohaku.
+
+## デジタル地下室の他のコンテンツ
+
+- note（目次）：https://note.com/sumaho_lab/n/n96ded41773ed
+- BOOTH（デジタル地下室のショップ）：https://digital-basement.booth.pm/
